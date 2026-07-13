@@ -1,0 +1,15 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "attr-quotes": "error",
+    "doctype-html": "error",
+    "element-required-attributes": "error",
+    "heading-level": "off",
+    "long-title": "off",
+    "no-inline-style": "error",
+    "no-trailing-whitespace": "error",
+    "prefer-native-element": "off",
+    "require-sri": "off",
+    "void-style": "off"
+  }
+}
