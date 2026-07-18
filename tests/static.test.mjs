@@ -43,7 +43,7 @@ for (const [relative, canonical] of routes) {
   assert.match(html, /<title>[^<]+<\/title>/, `${relative}: title`);
   assert.match(html, /<meta name="description" content="[^"]+">/, `${relative}: description`);
   assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`), `${relative}: canonical`);
-  assert.match(html, /<meta property="og:image" content="https:\/\/scrapetoken\.com\/assets\/social-card\.png">/, `${relative}: social image`);
+  assert.match(html, /<meta property="og:image" content="https:\/\/scrapetoken\.com\/assets\/og\.png">/, `${relative}: social image`);
   assert.match(html, /<meta name="twitter:card" content="summary_large_image">/, `${relative}: Twitter card`);
   assert.match(html, /<link rel="icon" href="\/assets\/favicon\.svg" type="image\/svg\+xml">/, `${relative}: favicon`);
   assert.match(html, /<a class="skip-link" href="#main">Skip to content<\/a>/, `${relative}: skip link`);
