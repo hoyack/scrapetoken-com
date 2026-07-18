@@ -20,13 +20,13 @@ const page = ({ title, description, canonical, body, robots = 'index,follow' }) 
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="https://scrapetoken.com/assets/social-card.png">
+  <meta property="og:image" content="https://scrapetoken.com/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${title}">
   <meta name="twitter:description" content="${description}">
-  <meta name="twitter:image" content="https://scrapetoken.com/assets/social-card.png">
+  <meta name="twitter:image" content="https://scrapetoken.com/assets/og.png">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/styles.css">
   <script src="/assets/app.js" defer></script>
@@ -83,12 +83,18 @@ const pages = [
         <div class="hero-copy">
           <p class="eyebrow">Data → workflow automation · Hoyack portfolio</p>
           <h1>From messy sources to systems that move work</h1>
-          <p class="lede">ScrapeToken is Hoyack’s name for extracting structured signal from brittle websites, portals, and documents — then wiring it into workflows your team already runs.</p>
+          <p class="lede">ScrapeToken is Hoyack's name for extracting structured signal from brittle websites, portals, and documents — then wiring it into workflows your team already runs.</p>
           <div class="button-row">
             <a class="button" href="/waitlist/">Join the waitlist</a>
             <a class="button button-ghost" href="${pilotUrl}">Talk to us about a pilot</a>
           </div>
           <p class="microcopy">Permissioned sources. Auditable outputs. Human review where accuracy matters.</p>
+        </div>
+        <div class="hero-visual">
+          <picture>
+            <source srcset="/assets/hero.webp" type="image/webp">
+            <img src="/assets/hero.png" alt="" width="1536" height="1024" loading="eager" decoding="async">
+          </picture>
         </div>
         <div class="pipeline-card" role="img" aria-label="ScrapeToken data pipeline illustration">
           <div class="pipeline-header"><span>WORKFLOW / 014</span><span class="status"><i></i>READY</span></div>
@@ -268,6 +274,6 @@ await writeFile(path.join(dist, 'sitemap.xml'), sitemap, 'utf8');
 await writeFile(path.join(dist, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: https://scrapetoken.com/sitemap.xml\n', 'utf8');
 await writeFile(path.join(dist, '_redirects'), '# Netlify serves directory index files and the root 404.html automatically.\n', 'utf8');
 
-const requiredAssets = ['styles.css', 'app.js', 'favicon.svg', 'social-card.png'];
+const requiredAssets = ['styles.css', 'app.js', 'favicon.svg', 'social-card.png', 'hero.png', 'hero.webp', 'og.png', 'og.webp'];
 for (const asset of requiredAssets) await readFile(path.join(dist, 'assets', asset));
 console.log(`Built ${pages.length} HTML routes into dist/.`);
