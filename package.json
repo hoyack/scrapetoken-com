@@ -1,0 +1,23 @@
+{
+  "name": "scrapetoken-com",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production static MVP for ScrapeToken by Hoyack",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "html-validate \"dist/**/*.html\"",
+    "test:static": "node tests/static.test.mjs",
+    "test:browser": "node tests/browser.test.mjs",
+    "test:determinism": "node tests/determinism.test.mjs",
+    "test": "npm run build && npm run validate && npm run test:static && npm run test:determinism && npm run test:browser",
+    "screenshots": "SCREENSHOT_DIR=docs/screenshots node tests/browser.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "html-validate": "10.4.0",
+    "playwright": "^1.61.1"
+  }
+}
