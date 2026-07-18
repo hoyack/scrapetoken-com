@@ -69,6 +69,24 @@ Generated 2026-07-18 by Prometheus (Paperclip agent 015e788c) for HOY-206.
 | **Negative prompt** | text, letters, words, logo, watermark, people, humans, faces, photorealistic, cartoon, coins, crypto, bitcoin, money, currency, chains, locks |
 | **Outputs** | `assets/hero.webp` (46 KB), `assets/hero.png` (1.4 MB) |
 
+### Revision r1 (HOY-211 — CMO REJECT)
+
+**Reject reason:** Hero contained baked gibberish text labels on graph nodes (same failure class as ComfyUI_00037/00039 in interim QA). Color palette used orange accents (IntelliWyse-lookalike) instead of brand blue.
+
+| Parameter | Value |
+|-----------|-------|
+| **Checkpoint** | Juggernaut-XL_v9.safetensors |
+| **Seed** | random (MCP auto) |
+| **Steps** | 30 |
+| **Width × Height** | 1536 × 1024 |
+| **Batch size** | 3 |
+| **Selected image** | ComfyUI_00052_.png (prompt_id: 486b73f2-5449-44de-b2c8-f9e77a02d8fd) |
+| **Prompt** | Abstract data pipeline visualization. Clean geometric composition showing data flowing through transformation stages. Dark background with brand blue #3d8bfd accent lines forming a connected node topology — precise geometric shapes, thin flowing lines suggesting ETL workflows, abstract data processing stages rendered as minimalist art. No text, no labels, no words, no letters. Pure geometric abstraction with directional flow. Color palette: dark #0b1219 background, brand blue #3d8bfd accents, subtle white connecting lines. Professional data engineering aesthetic. |
+| **Negative prompt** | text, letters, words, labels, watermark, logo, people, humans, faces, photorealistic, cartoon, orange, amber, coins, crypto, bitcoin, currency, charts, graphs, bar charts, pie charts, axes, numbers, typography, glyphs |
+| **Outputs** | `assets/hero.webp` (122 KB), `assets/hero.png` (1.3 MB) |
+| **Hash (hero.webp)** | `803de3adc109fd3a7195792d6589aa6584276ddbe2e3fd5af1eb1e4a3cf6b98a` |
+| **QA** | Vision-checked: no text, letters, words, labels, or glyphs detected. Blue #3d8bfd color confirmed. No orange accents. Hash unique across all portfolio assets. |
+
 ## Web Optimization
 
 All images converted to WebP using ffmpeg at quality 85. PNG originals retained for fallback. `<picture>` elements used with WebP primary + PNG fallback. Explicit width/height attributes. Empty alt text (decorative). `loading="eager"` on hero images.
